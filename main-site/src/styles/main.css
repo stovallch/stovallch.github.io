@@ -174,4 +174,17 @@ body {
     justify-content: center;
     text-align: center; }
 
+/* 
+
+------------ Carousel --------------
+
+*/
+.carousel {
+  display: flex;
+  flex-direction: row;
+  padding: 10px; }
+  .carousel img {
+    width: 50vw;
+    padding-left: 20px; }
+
 /*# sourceMappingURL=main.css.map */
