@@ -16,6 +16,8 @@ We offer a range of debris and junk **clearing and hauling** services, including
 
 And much more! If it is unwanted, we will pick it up and take it away. 
 
+<!-- TODO: Image container image and text overlay -->
+
 <div class="scroll-container">
 	<div class="component is-end carousel">
 		<img src="/src/assets/images/work/deadwood-before.JPEG" alt="Deadwood before.">
@@ -40,5 +42,7 @@ We have a one ton truck and an 8' x 14' dump trailer. We also have the ability t
 </div>
 
 ## Why do we do it?
+
+<!-- TODO: This isn't finished -->
 
 Family, comunity and faith.
