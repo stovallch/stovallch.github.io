@@ -7,8 +7,10 @@
   },
   "scripts": {
     "dev": "astro dev",
+    "devHost": "astro dev --host",
     "build": "astro build",
     "preview": "astro preview",
+    "prevHost": "astro preview --host",
     "astro": "astro"
   },
   "dependencies": {
