@@ -1,0 +1,370 @@
+/*
+
+main.scss -> main.css 
+
+File containes the overall site styles.
+
+*/
+
+
+/* 
+
+------------ Colors --------------
+
+*/
+
+$body-color: #f0e3c2;
+$body-color-dark: #181818;
+
+$border-color: #0b330b;
+$border-color-dark: #4f684c;
+
+$menu-item-color: #174417;
+$menu-item-color-dark: #b8d8b7;
+
+$menu-item-hovor-color: #a5bea5;
+$menu-item-hovor-color-dark: #274b2c;
+
+$title-color: #0f3d0f;
+$title-color-dark: #3b7c37;
+
+$text-color: #011b02;
+$text-color-dark: #ddecdc;
+
+$list-color: #076d0b;
+$list-color-dark: #c0ffbb;
+
+$faded-text-color: #011b023b;
+$faded-text-color-dark: #b6dfb328;
+
+
+/* 
+
+------------ Site-Wide --------------
+
+*/
+
+// Light-dark mode
+:root {
+	color-scheme: light dark;
+}
+
+body {
+	// Background
+	background-color: light-dark($body-color, $body-color-dark);
+
+	// Font
+	font-family: sans-serif;
+	font-weight: 400;
+	font-size: larger;
+	&p {
+		color: light-dark($text-color, $text-color-dark);
+	}
+
+	// Display
+	display: flex;
+	width: 100%;
+	min-height: 100vh;
+	margin: 0;
+	padding: 0;
+
+	// Layout/Alighnment
+	justify-content: center;
+	align-items: stretch;
+}
+
+
+/* 
+
+------------ Main Page --------------
+
+*/
+
+#page {
+	// Background
+	background-color: light-dark($body-color, $body-color-dark);
+	border: 1px solid light-dark($border-color, $border-color-dark);
+	border-top: 0px;
+	border-bottom: 0px;
+
+	// Display
+	display: grid;
+	max-width: none;
+	width: 100%;
+	max-height: none;
+	height: 100dvh;
+	overflow: hidden;
+	padding: 0;
+
+	// Layout/Alignment
+	position: relative;
+	grid-template-areas:
+	"nb nb ct"
+	"sc sc ct"
+	"ft ft ct";
+	grid-template-rows: 10% 85% 5%;
+
+	@media screen and (max-width: 1120px){
+		grid-template-areas: 
+		"nb"
+		"sc"
+		"ct"
+		"ft";
+		grid-template-rows: 10% 70% 15% 5%;
+	}
+
+	#nb {
+		grid-area: nb;
+	}
+
+	#sc {
+		grid-area: sc;
+	}
+
+	#ct {
+		grid-area: ct;
+	}
+
+	#ft {
+		grid-area: ft;
+	}
+}
+
+
+/* 
+
+------------ All Components --------------
+
+*/
+
+.component {
+	// Display
+	display: flex;
+	padding: 20px;
+
+	// Layout/Alignment
+	flex-direction: column;
+	&.navbar {
+		flex-direction: row;
+	}
+
+	// Border
+	border-right: 1px solid light-dark($border-color, $border-color-dark);
+	&.is-end {
+		border-right: none;
+	}
+	&.navbar {
+		border-bottom: 1px solid light-dark($border-color, $border-color-dark);
+	}
+	&.is-bottom {
+		border-top: 1px solid light-dark($border-color, $border-color-dark);
+		border-bottom: 1px solid light-dark($border-color, $border-color-dark);
+		padding: 0;
+		align-items: center;
+		justify-content: center;
+		p {
+			font-size: xx-small;
+			color: light-dark($faded-text-color, $faded-text-color-dark);
+		}
+	}
+}
+
+/* 
+
+------------ Navbar--------------
+
+*/
+
+.navbar {
+	// Background for sticky header
+	background-color: light-dark($body-color, $body-color-dark);
+	border-top: 1px solid light-dark($border-color, $border-color-dark);
+
+	// Layout/Alignment
+	max-height: 50px;
+	min-height: 50px;
+	justify-content: center;
+	align-items: center;
+	position: sticky;
+
+	a {
+		color: light-dark($menu-item-color, $menu-item-color-dark);
+		text-decoration: none;
+
+		&:hover {
+			color: light-dark($menu-item-hovor-color, $menu-item-hovor-color-dark);
+		}
+	}
+
+	.menu-item {
+		padding-left: 2%;
+		padding-right: 2%;
+	}
+
+	.logo {
+		padding-top: 64px;
+		width: 128px;
+		height: 128px;
+	}
+}
+
+/* 
+
+------------ Scroll Container --------------
+
+*/
+
+.scroll-container {
+	overflow: auto;
+	scroll-behavior: smooth;
+}
+
+/* 
+
+------------ Scroller - Scrollable Component --------------
+
+*/
+
+.scroller {
+	flex-shrink: 0;
+}
+
+.scroller-content {
+	// Display
+	display: flex;
+	
+	// Layout/Alignment
+	flex-direction: column;
+
+	& h2 {
+		// Display
+		display: flex;
+		padding-top: 20px;
+		color: light-dark($title-color, $title-color-dark);
+
+		// Layout/Alignment
+		justify-content: center;
+		scroll-margin-top: 50px;
+	}
+
+	& p {
+		// Display
+		color: light-dark($text-color, $text-color-dark);
+		text-align: center;
+	}
+
+	& ul {
+		// Display
+		display: flex;
+		list-style-type: none;
+		padding: 0;
+		font-weight: 700;
+		color: light-dark($list-color, $list-color-dark);
+
+		// Layout/Alignment
+		flex-direction: column;
+		align-items: center;
+
+		& li {
+			padding: 5px;
+		}
+	}
+}
+
+/* 
+
+------------ Contact Panel --------------
+
+*/
+
+.contact-us {
+	background-color: light-dark($body-color, $body-color-dark);
+	border-top: 1px solid light-dark($border-color, $border-color-dark);
+	border-bottom: 1px solid light-dark($border-color, $border-color-dark);
+	display: flex;
+
+	flex-direction: column;
+
+	justify-content: center;
+	align-items: center;
+
+	@media screen and (max-width: 1120px){
+		border-top: 1px solid light-dark($border-color, $border-color-dark);
+
+		flex-direction: row;
+	}
+
+	a {
+		// Display
+		display: flex;
+		color: light-dark($menu-item-color, $menu-item-color-dark);
+		text-decoration: none;
+
+		// Layout/Alignment
+		flex-direction: column;
+		align-items: center;
+
+		&:hover {
+			color: light-dark($menu-item-hovor-color, $menu-item-hovor-color-dark);
+		}
+
+		@media screen and (max-width: 1120px){
+			padding: 0;
+			padding-left: 20px;
+			font-size: 1.5vw;
+			& p {
+				margin: 0;
+			}
+		}
+
+		@media screen and (max-width: 749px) {
+			& svg {
+				width: 24px;
+				height: 24px;
+			}
+			& p {
+				display: none;
+			}
+		}
+	}
+
+	& h2 {
+		// Display
+		display: flex;
+		padding-top: 20px;
+		color: light-dark($title-color, $title-color-dark);
+
+		// Layout/Alignment
+		justify-content: center;
+
+		text-align: center;
+
+		@media screen and (max-width: 1120px){
+			padding-top: 0;
+			font-size: 2.2vw;
+		}
+
+		@media screen and (max-width: 749px) {
+			font-size: 24px;
+		}
+	}
+}
+
+/* 
+
+------------ Carousel --------------
+
+*/
+
+.carousel{
+	display: flex;
+
+	flex-direction: row;
+
+	padding: 10px;
+
+	& img {
+		width: 50vw;
+		padding-left: 20px;
+	}
+}

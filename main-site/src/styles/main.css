@@ -1,0 +1,226 @@
+/*
+
+main.scss -> main.css 
+
+File containes the overall site styles.
+
+*/
+/* 
+
+------------ Colors --------------
+
+*/
+/* 
+
+------------ Site-Wide --------------
+
+*/
+:root {
+  color-scheme: light dark; }
+
+body {
+  background-color: light-dark(#f0e3c2, #181818);
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: larger;
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+  align-items: stretch; }
+  bodyp {
+    color: light-dark(#011b02, #ddecdc); }
+
+/* 
+
+------------ Main Page --------------
+
+*/
+#page {
+  background-color: light-dark(#f0e3c2, #181818);
+  border: 1px solid light-dark(#0b330b, #4f684c);
+  border-top: 0px;
+  border-bottom: 0px;
+  display: grid;
+  max-width: none;
+  width: 100%;
+  max-height: none;
+  height: 100dvh;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  grid-template-areas: "nb nb ct" "sc sc ct" "ft ft ct";
+  grid-template-rows: 10% 85% 5%; }
+  @media screen and (max-width: 1120px) {
+    #page {
+      grid-template-areas: "nb" "sc" "ct" "ft";
+      grid-template-rows: 10% 70% 15% 5%; } }
+  #page #nb {
+    grid-area: nb; }
+  #page #sc {
+    grid-area: sc; }
+  #page #ct {
+    grid-area: ct; }
+  #page #ft {
+    grid-area: ft; }
+
+/* 
+
+------------ All Components --------------
+
+*/
+.component {
+  display: flex;
+  padding: 20px;
+  flex-direction: column;
+  border-right: 1px solid light-dark(#0b330b, #4f684c); }
+  .component.navbar {
+    flex-direction: row; }
+  .component.is-end {
+    border-right: none; }
+  .component.navbar {
+    border-bottom: 1px solid light-dark(#0b330b, #4f684c); }
+  .component.is-bottom {
+    border-top: 1px solid light-dark(#0b330b, #4f684c);
+    border-bottom: 1px solid light-dark(#0b330b, #4f684c);
+    padding: 0;
+    align-items: center;
+    justify-content: center; }
+    .component.is-bottom p {
+      font-size: xx-small;
+      color: light-dark(#011b023b, #b6dfb328); }
+
+/* 
+
+------------ Navbar--------------
+
+*/
+.navbar {
+  background-color: light-dark(#f0e3c2, #181818);
+  border-top: 1px solid light-dark(#0b330b, #4f684c);
+  max-height: 50px;
+  min-height: 50px;
+  justify-content: center;
+  align-items: center;
+  position: sticky; }
+  .navbar a {
+    color: light-dark(#174417, #b8d8b7);
+    text-decoration: none; }
+    .navbar a:hover {
+      color: light-dark(#a5bea5, #274b2c); }
+  .navbar .menu-item {
+    padding-left: 2%;
+    padding-right: 2%; }
+  .navbar .logo {
+    padding-top: 64px;
+    width: 128px;
+    height: 128px; }
+
+/* 
+
+------------ Scroll Container --------------
+
+*/
+.scroll-container {
+  overflow: auto;
+  scroll-behavior: smooth; }
+
+/* 
+
+------------ Scroller - Scrollable Component --------------
+
+*/
+.scroller {
+  flex-shrink: 0; }
+
+.scroller-content {
+  display: flex;
+  flex-direction: column; }
+  .scroller-content h2 {
+    display: flex;
+    padding-top: 20px;
+    color: light-dark(#0f3d0f, #3b7c37);
+    justify-content: center;
+    scroll-margin-top: 50px; }
+  .scroller-content p {
+    color: light-dark(#011b02, #ddecdc);
+    text-align: center; }
+  .scroller-content ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    font-weight: 700;
+    color: light-dark(#076d0b, #c0ffbb);
+    flex-direction: column;
+    align-items: center; }
+    .scroller-content ul li {
+      padding: 5px; }
+
+/* 
+
+------------ Contact Panel --------------
+
+*/
+.contact-us {
+  background-color: light-dark(#f0e3c2, #181818);
+  border-top: 1px solid light-dark(#0b330b, #4f684c);
+  border-bottom: 1px solid light-dark(#0b330b, #4f684c);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; }
+  @media screen and (max-width: 1120px) {
+    .contact-us {
+      border-top: 1px solid light-dark(#0b330b, #4f684c);
+      flex-direction: row; } }
+  .contact-us a {
+    display: flex;
+    color: light-dark(#174417, #b8d8b7);
+    text-decoration: none;
+    flex-direction: column;
+    align-items: center; }
+    .contact-us a:hover {
+      color: light-dark(#a5bea5, #274b2c); }
+    @media screen and (max-width: 1120px) {
+      .contact-us a {
+        padding: 0;
+        padding-left: 20px;
+        font-size: 1.5vw; }
+        .contact-us a p {
+          margin: 0; } }
+    @media screen and (max-width: 749px) {
+      .contact-us a svg {
+        width: 24px;
+        height: 24px; }
+      .contact-us a p {
+        display: none; } }
+  .contact-us h2 {
+    display: flex;
+    padding-top: 20px;
+    color: light-dark(#0f3d0f, #3b7c37);
+    justify-content: center;
+    text-align: center; }
+    @media screen and (max-width: 1120px) {
+      .contact-us h2 {
+        padding-top: 0;
+        font-size: 2.2vw; } }
+    @media screen and (max-width: 749px) {
+      .contact-us h2 {
+        font-size: 24px; } }
+
+/* 
+
+------------ Carousel --------------
+
+*/
+.carousel {
+  display: flex;
+  flex-direction: row;
+  padding: 10px; }
+  .carousel img {
+    width: 50vw;
+    padding-left: 20px; }
+
+/*# sourceMappingURL=main.css.map */

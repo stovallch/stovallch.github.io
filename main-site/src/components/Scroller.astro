@@ -1,0 +1,11 @@
+---
+import * as log from "../pages/scrollers/full.md";
+const compiled = await log.compiledContent();
+---
+
+<div class="scroller">
+	<div class="scroller-title">{log.frontmatter.title}</div>
+	<div class="scroller-content">
+		<Fragment set:html={compiled} />
+	</div>
+</div>
