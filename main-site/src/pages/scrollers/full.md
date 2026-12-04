@@ -20,13 +20,13 @@ And much more! If it is unwanted, we will pick it up and take it away.
 
 <div class="scroll-container">
 	<div class="component is-end carousel">
-		<img src="/src/assets/images/work/deadwood-before.JPEG" alt="Deadwood before.">
-		<img src="/src/assets/images/work/deadwood-after.JPEG" alt="Deadwood after.">
-		<img src="/src/assets/images/work/garage-before.JPEG" alt="Dump trailer and pickup truck.">
-		<img src="/src/assets/images/work/garage-after.JPEG" alt="Dump trailer and pickup truck.">
-		<img src="/src/assets/images/work/cement-before.png" alt="Dump trailer and pickup truck.">
-		<img src="/src/assets/images/work/cement-during.JPEG" alt="Dump trailer and pickup truck.">
-		<img src="/src/assets/images/work/cement-after.JPEG" alt="Dump trailer and pickup truck.">
+		<img src="/work/deadwood-before.JPEG" alt="Deadwood before.">
+		<img src="/work/deadwood-after.JPEG" alt="Deadwood after.">
+		<img src="/work/garage-before.JPEG" alt="Dump trailer and pickup truck.">
+		<img src="/work/garage-after.JPEG" alt="Dump trailer and pickup truck.">
+		<img src="/work/cement-before.png" alt="Dump trailer and pickup truck.">
+		<img src="/work/cement-during.JPEG" alt="Dump trailer and pickup truck.">
+		<img src="/work/cement-after.JPEG" alt="Dump trailer and pickup truck.">
 	</div>
 </div>
 
@@ -36,8 +36,8 @@ We have a one ton truck and an 8' x 14' dump trailer. We also have the ability t
 
 <div class="scroll-container">
 	<div class="component is-end carousel">
-		<img src="/src/assets/images/work/sch_equipmemt.png" alt="Dump trailer and pickup truck.">
-		<img src="/src/assets/images/work/cement-during.JPEG" alt="Dump trailer and pickup truck.">
+		<img src="/work/sch_equipmemt.png" alt="Dump trailer and pickup truck.">
+		<img src="/work/cement-during.JPEG" alt="Dump trailer and pickup truck.">
 	</div>
 </div>
 
