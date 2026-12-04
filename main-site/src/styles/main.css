@@ -40,6 +40,9 @@ body {
 */
 #page {
   background-color: light-dark(#f0e3c2, #181818);
+  border: 1px solid light-dark(#0b330b, #4f684c);
+  border-top: 0px;
+  border-bottom: 0px;
   display: grid;
   max-width: none;
   width: 100%;
@@ -50,6 +53,10 @@ body {
   position: relative;
   grid-template-areas: "nb nb ct" "sc sc ct" "ft ft ct";
   grid-template-rows: 10% 85% 5%; }
+  @media screen and (max-width: 1120px) {
+    #page {
+      grid-template-areas: "nb" "sc" "ct" "ft";
+      grid-template-rows: 10% 70% 15% 5%; } }
   #page #nb {
     grid-area: nb; }
   #page #sc {
@@ -77,6 +84,7 @@ body {
     border-bottom: 1px solid light-dark(#0b330b, #4f684c); }
   .component.is-bottom {
     border-top: 1px solid light-dark(#0b330b, #4f684c);
+    border-bottom: 1px solid light-dark(#0b330b, #4f684c);
     padding: 0;
     align-items: center;
     justify-content: center; }
@@ -91,6 +99,7 @@ body {
 */
 .navbar {
   background-color: light-dark(#f0e3c2, #181818);
+  border-top: 1px solid light-dark(#0b330b, #4f684c);
   max-height: 50px;
   min-height: 50px;
   justify-content: center;
@@ -155,10 +164,17 @@ body {
 
 */
 .contact-us {
+  background-color: light-dark(#f0e3c2, #181818);
+  border-top: 1px solid light-dark(#0b330b, #4f684c);
+  border-bottom: 1px solid light-dark(#0b330b, #4f684c);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center; }
+  @media screen and (max-width: 1120px) {
+    .contact-us {
+      border-top: 1px solid light-dark(#0b330b, #4f684c);
+      flex-direction: row; } }
   .contact-us a {
     display: flex;
     color: light-dark(#174417, #b8d8b7);
@@ -167,12 +183,32 @@ body {
     align-items: center; }
     .contact-us a:hover {
       color: light-dark(#a5bea5, #274b2c); }
+    @media screen and (max-width: 1120px) {
+      .contact-us a {
+        padding: 0;
+        padding-left: 20px;
+        font-size: 1.5vw; }
+        .contact-us a p {
+          margin: 0; } }
+    @media screen and (max-width: 749px) {
+      .contact-us a svg {
+        width: 24px;
+        height: 24px; }
+      .contact-us a p {
+        display: none; } }
   .contact-us h2 {
     display: flex;
     padding-top: 20px;
     color: light-dark(#0f3d0f, #3b7c37);
     justify-content: center;
     text-align: center; }
+    @media screen and (max-width: 1120px) {
+      .contact-us h2 {
+        padding-top: 0;
+        font-size: 2.2vw; } }
+    @media screen and (max-width: 749px) {
+      .contact-us h2 {
+        font-size: 24px; } }
 
 /* 
 
